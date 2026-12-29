@@ -1,4 +1,4 @@
-# SUSH
+# sush
 
 A bash-like shell for Linux, written from scratch in C++17. It requires no external libraries.
 
@@ -71,8 +71,6 @@ To revert: `chsh -s /bin/bash`
 
 
 
-
-#TURKISH VERSION
 
 # sush
 
