@@ -63,10 +63,11 @@ void startJobControl(Shell& sh) {
     if (tcsetpgrp(sh.ttyFd, sh.shellPgid) != 0 || tcgetattr(sh.ttyFd, &sh.shellModes) != 0) return;
     sh.jobControl = true;
 }
-
+// Well Most of yall gonna think Why i choose SUSH name. Well i think SUDO and SHELL so SU / SH Then randomly i think this name is good so i just Go for it and thats it.
+// The ASCII art that i have in my steam Comments  i just copy paste it >:D HECK YEAHHH so good right ?
 const char* BANNER = R"(
  ____            _
-/ ___| _   _ ___| |__
+/ ___| _   _ ___| |__                    
 \___ \| | | / __| '_ \
  ___) | |_| \__ \ | | |
 |____/ \__,_|___/_| |_|
