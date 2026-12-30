@@ -6,7 +6,7 @@ Still work in progress but its better than the old [mini-shell] version that i c
 AND Yes this was actually a project from my old project [mini-shell]
 
 
-#*History Behind Sush
+# History Behind Sush
 
 So basically my first project [mini-shell] i created this before sush so i wonder how much can i go for a shell ? 
 so i gave alll my skills for that shell sometimes i even watch c/c++ coding videos and how linux shell works thanks to the https://www.linuxfromscratch.org/
