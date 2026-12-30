@@ -20,6 +20,10 @@ Have fun using my child
 -Gorkemstryy 
 
 
-#Note 
-ima take a break from now on i need to focus my school life as a high schooler.
-Thanks for everything
+# Note 
+
+
+Im gonna take a break from now on.I need to focus my school life as a high schooler.
+Thanks for everything.
+
+ -Görkem Saraç or as known as gorkemstryy / Sudo
