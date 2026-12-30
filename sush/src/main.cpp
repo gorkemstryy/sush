@@ -67,7 +67,7 @@ void startJobControl(Shell& sh) {
 // The ASCII art that i have in my steam Comments  i just copy paste it >:D HECK YEAHHH so good right ?
 const char* BANNER = R"(
  ____            _
-/ ___| _   _ ___| |__                    
+/ ___| _   _ ___| |__
 \___ \| | | / __| '_ \
  ___) | |_| \__ \ | | |
 |____/ \__,_|___/_| |_|
