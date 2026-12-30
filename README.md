@@ -17,9 +17,6 @@ it took me 2 months to finish this project but no matter what its still at beta 
 Have fun using my child
 
 
--Gorkemstryy 
-
-
 # Note 
 
 
@@ -27,3 +24,4 @@ Im gonna take a break from now on.I need to focus my school life as a high schoo
 Thanks for everything.
 
  -Görkem Saraç or as known as gorkemstryy / Sudo
+
