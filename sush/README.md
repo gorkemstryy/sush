@@ -42,17 +42,6 @@ Type `help` for a list of built-in commands.
 `wait -n`, `read -u`, and bash-completion support. sush is not a direct, drop-in replacement for bash or zsh,
 and it has not undergone official POSIX compliance testing.
 
-## Before setting as your login shell
-
-Try using it as `./sush` for a while first. If you wish to set it as your default shell:
-
-```sh
-sudo make install
-echo /usr/local/bin/sush | sudo tee -a /etc/shells
-chsh -s /usr/local/bin/sush
-```
-
-To revert: `chsh -s /bin/bash`
 
 ## Code structure
 
@@ -116,17 +105,6 @@ Yerleşik komutların listesi için `help` yaz.
 `wait -n`, `read -u`, bash-completion desteği. sush, bash'in veya zsh'in birebir yerine geçmez
 ve resmi bir POSIX uyumluluk testinden geçmemiştir.
 
-## Login shell yapmadan önce
-
-Önce bir süre `./sush` olarak kullan. Varsayılan shell yapmak istersen:
-
-```sh
-sudo make install
-echo /usr/local/bin/sush | sudo tee -a /etc/shells
-chsh -s /usr/local/bin/sush
-```
-
-Geri dönmek için: `chsh -s /bin/bash`
 
 ## Kod yapısı
 
